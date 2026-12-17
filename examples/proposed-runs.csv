@@ -1,0 +1,15 @@
+id,configuration,speed_mps,angle_deg,role,block
+R01,Clean,15,0,control,A
+R09,Clean,35,0,run,A
+R06,Clean,35,4,run,A
+R13,Clean,25,4,run,A
+R04,Clean,25,4,run,A
+R10,Clean,25,0,run,A
+R11,Flap,25,0,run,A
+R05,Flap,25,4,run,A
+R07,Flap,35,4,run,A
+R08,Flap,35,0,run,A
+R12,Flap,15,0,run,A
+R03,Flap,15,4,run,A
+R02,Clean,15,4,run,A
+R14,Clean,15,0,repeat,A

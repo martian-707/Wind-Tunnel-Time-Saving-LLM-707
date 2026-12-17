@@ -1,0 +1,16 @@
+{
+  "name": "wind-tunnel-707",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wind tunnel capability screening, evidence retrieval and test-time planning.",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "demo": "node scripts/build.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "setup:pdf": "npm install --no-save --package-lock=false pdfjs-dist@5.6.205"
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id":"cranfield", "name":"8 × 6 Wind Tunnel", "operator":"Cranfield University",
+    "width":2.4, "height":1.8, "min":5, "max":50, "agreedMax":45, "balance":6, "piv":true, "ground":true, "groundMax":null,
+    "sources":[
+      {"label":"Cranfield · Key facts","url":"https://www.cranfield.ac.uk/Facilities/8x6-Wind-Tunnel","text":"Cranfield lists a 2.4 × 1.8 m working section at 5–50 m/s, six-axis balances, pressure scanning and high-speed PIV. A moving belt is available. Road-vehicle testing is described up to 45 m/s."},
+      {"label":"NWTF · 8ft × 6ft","url":"https://www.nwtf.ac.uk/facilities/facility-speed/low-speed/","text":"The National Wind Tunnel Facility directory lists the Cranfield 8 × 6 speed range as 5–45 m/s. Confirm operation above 45 m/s directly with the facility."}
+    ]
+  },
+  {
+    "id":"soton-hs", "name":"7 × 5 · High-speed section", "operator":"University of Southampton",
+    "width":2.1, "height":1.5, "min":4, "max":45, "balance":3, "piv":null, "ground":true, "groundMax":40,
+    "sources":[{"label":"Southampton · High-speed section","url":"https://www.southampton.ac.uk/research/facilities/aerodynamics-7x5-wind-tunnel","text":"The 7 × 5 high-speed section measures 2.1 m across and 1.5 m high, with an airspeed range of 4–45 m/s. The roof balance measures lift, drag and pitching moment. The moving ground reaches 40 m/s."}]
+  },
+  {
+    "id":"soton-ls", "name":"7 × 5 · Low-speed section", "operator":"University of Southampton",
+    "width":4.6, "height":3.7, "min":null, "max":11, "balance":6, "piv":null, "ground":null, "groundMax":null,
+    "sources":[{"label":"Southampton · Low-speed section","url":"https://www.southampton.ac.uk/research/facilities/aerodynamics-7x5-wind-tunnel","text":"The return section of the same 7 × 5 tunnel measures 4.6 m across by 3.7 m high and reaches 11 m/s. A six-component load cell sits below the floor. This section and the high-speed section share one tunnel."}]
+  },
+  {
+    "id":"glasgow", "name":"de Havilland Low Speed", "operator":"University of Glasgow",
+    "width":2.74, "height":2.1, "min":null, "max":60, "balance":6, "piv":true, "ground":null, "groundMax":null,
+    "sources":[{"label":"NWTF · de Havilland","url":"https://www.nwtf.ac.uk/facility/dehavilland-low-speed-wind-tunnel/","text":"Glasgow lists a 2.74 × 2.1 m test section with a maximum speed of 60 m/s. A six-axis platform load cell, pressure and velocity instrumentation and stereo PIV are listed. Check the lower operating limit."}]
+  },
+  {
+    "id":"mitchell", "name":"R.J. Mitchell", "operator":"University of Southampton",
+    "width":3.5, "height":2.4, "min":null, "max":40, "balance":6, "piv":true, "ground":true, "groundMax":40,
+    "sources":[
+      {"label":"Southampton · Technical specification","url":"https://www.southampton.ac.uk/research/facilities/r-j-mitchell-wind-tunnel","text":"The operator describes a 3.5 × 2.4 m section, a movable floor, a six-component overhead balance and PIV. Use this smaller height as the planning envelope and check clearance with the operator."},
+      {"label":"NWTF · R.J. Mitchell","url":"https://www.nwtf.ac.uk/facility/r-j-mitchell/","text":"The NWTF entry gives 3.5 × 2.44 m, a maximum speed of 40 m/s and a rolling road up to 40 m/s. The height differs from the university page."}
+    ]
+  },
+  {
+    "id":"imperial", "name":"10 × 5 · Lower section", "operator":"Imperial College London",
+    "width":3.04, "height":1.52, "min":null, "max":32, "balance":6, "piv":true, "ground":true, "groundMax":41,
+    "sources":[{"label":"NWTF · Imperial 10 × 5","url":"https://www.nwtf.ac.uk/facility/imperial-college-10x5-low-speed-wind-tunnel/","text":"The lower test section is listed as 3.04 × 1.52 m, with 32 m/s maximum airflow, a 6-axis balance and PIV. The 41 m/s limit refers to the rolling road, not the airspeed."}]
+  },
+  {
+    "id":"gaster", "name":"Gaster Low Turbulence", "operator":"City St George’s, University of London",
+    "width":0.91, "height":0.91, "min":null, "max":45, "balance":null, "piv":null, "ground":false, "groundMax":null,
+    "sources":[{"label":"NWTF · Low Turbulence","url":"https://www.nwtf.ac.uk/facility/low-turbulence-tunnel/","text":"Gaster has a square section of side 0.91 m. The maximum speed is 45 m/s. The listing mentions hot-wire and pressure measurements and no rolling road. Confirm any force balance or PIV needs."}]
+  },
+  {
+    "id":"lboro", "name":"Automotive Wind Tunnel", "operator":"Loughborough University",
+    "width":1.92, "height":1.32, "min":null, "max":50, "agreedMax":40, "balance":6, "piv":true, "ground":null, "groundMax":null,
+    "sources":[
+      {"label":"NWTF · Automotive equipment","url":"https://www.nwtf.ac.uk/facility/automotive/","text":"The 1.92 × 1.32 m Automotive section is listed with a 50 m/s maximum, a 45 m/s design speed, a six-component balance and several PIV options."},
+      {"label":"NWTF · Low-speed directory","url":"https://www.nwtf.ac.uk/facilities/facility-speed/low-speed/","text":"The NWTF directory gives 40 m/s for the same tunnel. Confirm requests above 40 m/s before relying on the higher listing."}
+    ]
+  }
+]

@@ -1,0 +1,224 @@
+{
+  "summary": {
+    "note": "Deterministic fixture checks only. The assumed time and cost inputs are illustrative. No physical trials or model evaluations.",
+    "runs": 14,
+    "baselineMinutes": 238,
+    "proposedMinutes": 162,
+    "tunnelMinutesSaved": 76,
+    "labelChecks": 15,
+    "labelsAgreed": 15,
+    "queries": 8,
+    "top1": 8,
+    "top3": 8
+  },
+  "checks": [
+    {
+      "section": "cranfield",
+      "min": 5,
+      "max": 45,
+      "edits": {},
+      "expected": "match",
+      "actual": "match"
+    },
+    {
+      "section": "cranfield",
+      "min": 5,
+      "max": 46,
+      "edits": {},
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "section": "cranfield",
+      "min": 5,
+      "max": 51,
+      "edits": {},
+      "expected": "outside",
+      "actual": "outside"
+    },
+    {
+      "section": "cranfield",
+      "min": 15,
+      "max": 35,
+      "edits": {
+        "area": 0.216
+      },
+      "expected": "match",
+      "actual": "match"
+    },
+    {
+      "section": "cranfield",
+      "min": 15,
+      "max": 35,
+      "edits": {
+        "area": 0.217
+      },
+      "expected": "outside",
+      "actual": "outside"
+    },
+    {
+      "section": "soton-hs",
+      "min": 4,
+      "max": 45,
+      "edits": {},
+      "expected": "match",
+      "actual": "match"
+    },
+    {
+      "section": "soton-hs",
+      "min": 4,
+      "max": 41,
+      "edits": {
+        "ground": true
+      },
+      "expected": "outside",
+      "actual": "outside"
+    },
+    {
+      "section": "soton-hs",
+      "min": 5,
+      "max": 35,
+      "edits": {
+        "piv": true
+      },
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "section": "soton-hs",
+      "min": 5,
+      "max": 35,
+      "edits": {
+        "balance": 6
+      },
+      "expected": "outside",
+      "actual": "outside"
+    },
+    {
+      "section": "soton-ls",
+      "min": 6,
+      "max": 11,
+      "edits": {},
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "section": "mitchell",
+      "min": 5,
+      "max": 41,
+      "edits": {},
+      "expected": "outside",
+      "actual": "outside"
+    },
+    {
+      "section": "imperial",
+      "min": 15,
+      "max": 32,
+      "edits": {},
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "section": "glasgow",
+      "min": 20,
+      "max": 55,
+      "edits": {},
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "section": "gaster",
+      "min": 10,
+      "max": 30,
+      "edits": {},
+      "expected": "outside",
+      "actual": "outside"
+    },
+    {
+      "section": "lboro",
+      "min": 20,
+      "max": 51,
+      "edits": {},
+      "expected": "outside",
+      "actual": "outside"
+    }
+  ],
+  "queries": [
+    {
+      "question": "Gaster hot-wire",
+      "section": "gaster",
+      "results": [
+        "gaster-1-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Glasgow stereo PIV",
+      "section": "glasgow",
+      "results": [
+        "glasgow-1-1",
+        "lboro-1-1",
+        "mitchell-1-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Cranfield speed limits",
+      "section": "cranfield",
+      "results": [
+        "cranfield-2-1",
+        "cranfield-1-1",
+        "glasgow-1-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Mitchell rolling road",
+      "section": "mitchell",
+      "results": [
+        "mitchell-2-1",
+        "cranfield-1-1",
+        "mitchell-1-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Imperial lower section",
+      "section": "imperial",
+      "results": [
+        "imperial-1-1",
+        "glasgow-1-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Loughborough automotive",
+      "section": "lboro",
+      "results": [
+        "lboro-1-1",
+        "lboro-2-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Southampton pitching moment",
+      "section": "soton-hs",
+      "results": [
+        "soton-hs-1-1",
+        "mitchell-1-1",
+        "mitchell-2-1"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Southampton return section 11",
+      "section": "soton-ls",
+      "results": [
+        "soton-ls-1-1",
+        "mitchell-1-1",
+        "mitchell-2-1"
+      ],
+      "rank": 1
+    }
+  ]
+}

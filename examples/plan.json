@@ -1,0 +1,24 @@
+{
+  "name": "Wing section study",
+  "width": 1.25,
+  "height": 0.32,
+  "area": 0.12,
+  "limit": 5,
+  "balance": 3,
+  "piv": false,
+  "ground": false,
+  "rates": {
+    "setup": 50,
+    "sample": 5,
+    "config": 12,
+    "speed": 3,
+    "angle": 1,
+    "tunnel": 420,
+    "engineer": 65,
+    "manual": 120,
+    "assisted": 50
+  },
+  "reorder": true,
+  "omit": [],
+  "csv": "id,configuration,speed_mps,angle_deg,role,block\nR01,Clean,15,0,control,A\nR02,Clean,15,4,run,A\nR03,Flap,15,4,run,A\nR04,Clean,25,4,run,A\nR05,Flap,25,4,run,A\nR06,Clean,35,4,run,A\nR07,Flap,35,4,run,A\nR08,Flap,35,0,run,A\nR09,Clean,35,0,run,A\nR10,Clean,25,0,run,A\nR11,Flap,25,0,run,A\nR12,Flap,15,0,run,A\nR13,Clean,25,4,run,A\nR14,Clean,15,0,repeat,A\n"
+}

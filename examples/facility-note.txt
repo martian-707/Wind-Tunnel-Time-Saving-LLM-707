@@ -1,0 +1,8 @@
+Demonstration tunnel
+Operator: Example laboratory (fictional)
+Section: 2.30 x 1.70 m
+Speed: 6 to 42 m/s
+Balance: 6 components
+PIV: yes
+Moving ground: no
+Fictional training data. This note illustrates the import format only.
